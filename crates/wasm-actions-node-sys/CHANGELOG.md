@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.4.0](https://github.com/oakcask/wasm-actions/compare/wasm-actions-node-sys-v0.3.2...wasm-actions-node-sys-v0.4.0) (2026-12-08)
+
+
+### ⚠ BREAKING CHANGES
+
+* removes unused WriteOption, CreateWriteStreamOption, CreateReadStreamOption
+
+### Bug Fixes
+
+* **deps:** update rust crate trybuild to 1.0.126 ([#325](https://github.com/oakcask/wasm-actions/issues/325)) ([b9f3498](https://github.com/oakcask/wasm-actions/commit/b9f34984aa31982c9f3aef7f088072e2c6f3efef))
+* remove WriteOption ([#249](https://github.com/oakcask/wasm-actions/issues/249)) ([808ae02](https://github.com/oakcask/wasm-actions/commit/808ae02c44dc303666daab0bde7be878434bc1b8))
+
 ## [0.3.2](https://github.com/oakcask/wasm-actions/compare/wasm-actions-node-sys-v0.3.1...wasm-actions-node-sys-v0.3.2) (2026-05-05)
 
 

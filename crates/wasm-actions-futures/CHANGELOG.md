@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.3](https://github.com/oakcask/wasm-actions/compare/wasm-actions-futures-v0.3.2...wasm-actions-futures-v0.3.3) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate trybuild to 1.0.126 ([#325](https://github.com/oakcask/wasm-actions/issues/325)) ([b9f3498](https://github.com/oakcask/wasm-actions/commit/b9f34984aa31982c9f3aef7f088072e2c6f3efef))
+
 ## [0.3.2](https://github.com/oakcask/wasm-actions/compare/wasm-actions-futures-v0.3.1...wasm-actions-futures-v0.3.2) (2026-05-05)
 
 
