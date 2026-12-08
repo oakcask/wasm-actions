@@ -16,16 +16,16 @@ default = []
 buffer = []
 crypto = ["web-sys/Crypto"]
 child_process = ["events", "stream"]
-events = []
-fs = []
-stream = ["buffer"]
+events = ["dep:js-sys"]
+fs = ["dep:js-sys"]
+stream = ["buffer", "dep:js-sys"]
 microtasks = []
 os = []
-process = []
+process = ["dep:js-sys"]
 
 [dependencies]
 wasm-bindgen = { workspace = true }
-js-sys = { workspace = true }
+js-sys = { workspace = true, optional = true }
 web-sys = { workspace = true, optional = true }
 
 [dev-dependencies]
