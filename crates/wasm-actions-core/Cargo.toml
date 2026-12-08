@@ -3,7 +3,6 @@ name = "wasm-actions-core"
 version = "0.10.2"
 edition = "2024"
 license.workspace = true
-homepage.workspace = true
 repository.workspace = true
 authors.workspace = true
 keywords.workspace = true
