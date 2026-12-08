@@ -3,7 +3,6 @@ name = "wasm-actions-build"
 version = "0.1.7"
 edition = "2024"
 license.workspace = true
-homepage.workspace = true
 repository.workspace = true
 authors.workspace = true
 keywords.workspace = true
